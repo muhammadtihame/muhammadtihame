@@ -8,7 +8,7 @@
 
 <!-- Flagship Animated Hero Banner with Embedded Real GitHub Profile Picture -->
 <a href="https://github.com/muhammadtihame">
-  <img src="assets/hero.svg" width="100%" alt="Mohammad Tihame — AI Engineer | Backend & Systems Engineer" />
+  <img src="assets/hero.svg" width="100%" alt="Mohammad Tihame — AI Developer | ML, DL, NLP, LLMs, Agentic AI, Generative AI, Robotics & Data Science" />
 </a>
 
 <br /><br />
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Portfolio-Featured_Work-070A12?style=for-the-badge&logo=vercel&logoColor=8B5CF6" alt="Featured work" />
 </a>&nbsp;
 <a href="https://github.com/muhammadtihame?tab=stars">
-  <img src="https://img.shields.io/badge/Focus-AI_&_Systems-070A12?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Focus: AI and Systems" />
+  <img src="https://img.shields.io/badge/Focus-AI_·_ML_·_Agents_·_Data-070A12?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Focus: AI, ML, Agents, and Data" />
 </a>
 
 <br /><br />
@@ -39,11 +39,11 @@
 
 ## About Me
 
-I'm **Mohammad Tihame**, an AI engineer focused on building intelligent systems and reliable software—from self-supervised vision models and multimodal agents to fast backend services and low-level search engines.
+I'm **Mohammad Tihame**, an **AI Developer** working across **artificial intelligence, machine learning, deep learning, NLP, LLMs, agentic AI, generative AI, robotics, data science, and data analytics**.
 
-My work sits at the intersection of **artificial intelligence**, **backend engineering**, and **systems programming**. Python is my primary language for research and applied ML, alongside **C++**, **Cython**, **C**, and **TypeScript** when performance, native integration, or end-to-end product execution matter.
+My work focuses on building practical intelligent systems—from self-supervised vision models and multimodal AI agents to RAG pipelines, predictive modeling, and data-driven applications. Python is my primary language across ML, DL, and analytics, alongside **C++**, **Cython**, **C**, and **TypeScript** when performance or product integration call for them.
 
-I prefer learning by building real systems, reading source code, measuring behavior, and refining architectures through iteration.
+I prefer learning by building real projects, reading research and source code, measuring behavior, and refining models and workflows through iteration.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -194,28 +194,28 @@ Generated directly inside this repository by [`.github/workflows/snake.yml`](.gi
     <td width="50%" valign="top">
       <h3>Currently Exploring</h3>
       <ul>
-        <li>Self-supervised representation learning &amp; latent-space world models.</li>
-        <li>Low-level performance engineering with C++, Cython, and SIMD.</li>
-        <li>Reliable agent orchestration, safety gates, and local inference pipelines.</li>
+        <li>Self-supervised representation learning, deep learning &amp; world models.</li>
+        <li>LLMs, NLP, generative AI, and multi-step agentic workflows.</li>
+        <li>Robotics, data science, and turning raw data into actionable analytics.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Engineering Interests</h3>
+      <h3>Core Domains</h3>
       <ul>
-        <li>AI Engineering &amp; Applied Machine Learning</li>
-        <li>Real-Time Backend &amp; Distributed Systems</li>
-        <li>Computer Vision &amp; Multimodal Interfaces</li>
-        <li>Model Context Protocol (MCP) &amp; RAG Infrastructure</li>
+        <li>AI, Machine Learning &amp; Deep Learning</li>
+        <li>NLP, LLMs, Generative AI &amp; Agentic AI</li>
+        <li>Robotics &amp; Computer Vision</li>
+        <li>Data Science &amp; Data Analytics</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>Development Philosophy</h3>
       <ul>
-        <li><b>Fundamentals first:</b> Understand data structures, interfaces, and trade-offs before adding complexity.</li>
-        <li><b>Build end to end:</b> Connect models, APIs, and UX into working software.</li>
-        <li><b>Measure &amp; iterate:</b> Prefer evidence, invariants, and steady refinement over hype.</li>
+        <li><b>Fundamentals first:</b> Understand the math, data, and model behavior before adding complexity.</li>
+        <li><b>Build end to end:</b> Turn research ideas, models, and analytics into usable AI applications.</li>
+        <li><b>Measure &amp; iterate:</b> Prefer evidence, clean evaluation, and steady refinement over hype.</li>
       </ul>
     </td>
   </tr>
