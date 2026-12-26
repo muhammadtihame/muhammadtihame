@@ -16,11 +16,14 @@
 <a href="https://github.com/muhammadtihame">
   <img src="https://img.shields.io/badge/GitHub-muhammadtihame-070A12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub profile" />
 </a>&nbsp;
+<a href="https://linkedin.com/in/mohammadtihame">
+  <img src="https://img.shields.io/badge/LinkedIn-mohammadtihame-070A12?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBCNjVDMiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMxLjY4IDEuNjggMCAwIDAgMCAxLjY4LTEuNjggMS42OCAwIDAgMC0xLjY4IDEuNjhNNi41IDE4LjVoMi43N3YtOC4zN0g2LjV2OC4zN3oiLz48L3N2Zz4=" alt="LinkedIn profile" />
+</a>&nbsp;
+<a href="https://x.com/mohammadtihame">
+  <img src="https://img.shields.io/badge/X-@mohammadtihame-070A12?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X profile" />
+</a>&nbsp;
 <a href="https://github.com/muhammadtihame?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-15_Public-070A12?style=for-the-badge&logo=git&logoColor=3B82F6" alt="Public repositories" />
-</a>&nbsp;
-<a href="#featured-projects">
-  <img src="https://img.shields.io/badge/Portfolio-Featured_Work-070A12?style=for-the-badge&logo=vercel&logoColor=8B5CF6" alt="Featured work" />
 </a>&nbsp;
 <a href="https://github.com/muhammadtihame?tab=stars">
   <img src="https://img.shields.io/badge/Focus-AI_·_ML_·_Agents_·_Data-070A12?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Focus: AI, ML, Agents, and Data" />
@@ -232,7 +235,13 @@ Always glad to connect with engineers, researchers, and builders working on ambi
 <br />
 
 <a href="https://github.com/muhammadtihame">
-  <img src="https://img.shields.io/badge/Follow_@muhammadtihame-070A12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Follow on GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-@muhammadtihame-070A12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Follow on GitHub" />
+</a>&nbsp;
+<a href="https://linkedin.com/in/mohammadtihame">
+  <img src="https://img.shields.io/badge/LinkedIn-mohammadtihame-070A12?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBCNjVDMiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMxLjY4IDEuNjggMCAwIDAgMCAxLjY4LTEuNjggMS42OCAwIDAgMC0xLjY4IDEuNjhNNi41IDE4LjVoMi43N3YtOC4zN0g2LjV2OC4zN3oiLz48L3N2Zz4=" alt="Connect on LinkedIn" />
+</a>&nbsp;
+<a href="https://x.com/mohammadtihame">
+  <img src="https://img.shields.io/badge/X-@mohammadtihame-070A12?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="Follow on X" />
 </a>
 
 <br /><br />
