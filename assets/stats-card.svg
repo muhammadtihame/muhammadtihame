@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="320" viewBox="0 0 490 320" fill="none" role="img" aria-label="GitHub profile statistics for muhammadtihame">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="85%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070A12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="488.5" height="318.5" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="488.5" height="318.5" rx="16" fill="url(#aura)"/>
+  <line x1="22" y1="1.2" x2="220" y2="1.2" stroke="url(#borderGlow)" stroke-width="2" stroke-linecap="round">
+    <animate attributeName="x1" values="22;248;22" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="220;468;220" dur="7s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Header -->
+  <circle cx="30" cy="31" r="4" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="35" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="0.3" fill="#F8FAFC">GitHub Telemetry</text>
+  <text x="468" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">LIVE · 2026-12-26</text>
+  <line x1="22" y1="49" x2="468" y2="49" stroke="#1E293B" stroke-width="1"/>
+
+  
+    <g transform="translate(22, 66)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.15s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">PUBLIC REPOS</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">13</text>
+    </g>
+    <g transform="translate(250, 66)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#3B82F6">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.23s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">CONTRIBUTIONS (1Y)</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">61</text>
+    </g>
+    <g transform="translate(22, 126)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#8B5CF6">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.31s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">COMMITS (1Y)</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">41</text>
+    </g>
+    <g transform="translate(250, 126)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.39s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">PULL REQUESTS</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">6</text>
+    </g>
+    <g transform="translate(22, 186)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.47s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">ACTIVE DAYS (1Y)</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">20</text>
+    </g>
+    <g transform="translate(250, 186)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#A78BFA">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.55s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">LONGEST STREAK</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">5d</text>
+    </g>
+    <g transform="translate(22, 246)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.63s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">CURRENT STREAK</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">5d</text>
+    </g>
+    <g transform="translate(250, 246)">
+      <rect width="216" height="50" rx="10" fill="#0D1220" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="30" rx="1.5" fill="#60A5FA">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="0.71s" repeatCount="indefinite"/>
+      </rect>
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">STARS / FOLLOWERS</text>
+      <text x="14" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">1 / 1</text>
+    </g>
+
+  <text x="22" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">SOURCE: GITHUB GRAPHQL API · 1 ISSUE(S) · NON-FORK PUBLIC REPOS</text>
+</svg>

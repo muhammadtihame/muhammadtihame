@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" fill="none" role="img" aria-label="Engineering domains marquee">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#070A12"/>
+    </linearGradient>
+    <linearGradient id="mFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070A12" stop-opacity="1"/>
+      <stop offset="8%" stop-color="#070A12" stop-opacity="0"/>
+      <stop offset="92%" stop-color="#070A12" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#070A12" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="mClip">
+      <rect x="0" y="0" width="1000" height="44" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mClip)">
+    <rect width="1000" height="44" fill="url(#mBg)"/>
+    <g>
+      <text x="0" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">PYTHON   ✦   PYTORCH   ✦   I-JEPA   ✦   C++20/23   ✦   CYTHON   ✦   FASTAPI   ✦   REACT NATIVE   ✦   TYPESCRIPT   ✦   MODEL CONTEXT PROTOCOL   ✦   RAG PIPELINES   ✦   MULTIMODAL AGENTS   ✦   COMPUTER VISION   ✦   SYSTEMS ENGINEERING   ✦   PYTHON   ✦   PYTORCH   ✦   I-JEPA   ✦   C++20/23   ✦   CYTHON   ✦   FASTAPI   ✦   REACT NATIVE   ✦   TYPESCRIPT   ✦   MODEL CONTEXT PROTOCOL   ✦   RAG PIPELINES   ✦   MULTIMODAL AGENTS   ✦   COMPUTER VISION   ✦   SYSTEMS ENGINEERING   ✦   </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1420 0" dur="30s" repeatCount="indefinite"/>
+    </g>
+    <rect width="1000" height="44" fill="url(#mFade)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="42.5" rx="12" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>

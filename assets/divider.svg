@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="34" viewBox="0 0 1000 34" fill="none" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070D" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#3B82F6" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseDot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 17 Q250 5 500 17 T1000 17" stroke="url(#divGrad)" stroke-width="1.4" opacity="0.85">
+    <animate attributeName="d" values="M0 17 Q250 5 500 17 T1000 17;M0 17 Q250 29 500 17 T1000 17;M0 17 Q250 5 500 17 T1000 17" dur="6.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 17 Q250 29 500 17 T1000 17" stroke="url(#divGrad)" stroke-width="1" opacity="0.35">
+    <animate attributeName="d" values="M0 17 Q250 29 500 17 T1000 17;M0 17 Q250 5 500 17 T1000 17;M0 17 Q250 29 500 17 T1000 17" dur="6.5s" repeatCount="indefinite"/>
+  </path>
+  <rect x="-180" y="16" width="180" height="2" rx="1" fill="url(#pulseDot)">
+    <animate attributeName="x" values="-180;1000" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

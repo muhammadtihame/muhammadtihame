@@ -1,145 +1,242 @@
 <!--
-  Mohammad Tihame — GitHub profile README
-  Replace any project descriptions marked as a placeholder after confirming the repo details.
-  GitHub README supports animated SVG/GIF embeds, but not custom JavaScript or CSS.
+  Mohammad Tihame — GitHub Profile Portfolio
+  All custom SVG visuals are self-contained inside ./assets/
+  Live telemetry and contribution snake are updated automatically via GitHub Actions.
 -->
 
 <div align="center">
 
-<!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:102A43,100:00D4FF&height=210&section=header&text=Mohammad%20Tihame&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20%26%20Systems%20Engineering&descAlignY=60&descSize=16&animation=fadeIn" alt="Animated header banner" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=00D4FF&center=true&vCenter=true&width=720&lines=Building+systems%2C+not+just+demos.;Exploring+AI%2C+machine+learning+%26+systems.;Turning+ideas+into+working+software.;Learning+in+public.+Building+in+public." alt="Animated typing introduction" />
+<!-- Flagship Animated Hero Banner with Embedded Real GitHub Profile Picture -->
+<a href="https://github.com/muhammadtihame">
+  <img src="assets/hero.svg" width="100%" alt="Mohammad Tihame — AI Engineer | Backend & Systems Engineer" />
 </a>
 
-<p>
-  <a href="https://github.com/muhammadtihame"><img src="https://img.shields.io/badge/GitHub-muhammadtihame-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Backend-0B7285?style=for-the-badge" alt="Focus: AI and backend" />
-  <img src="https://img.shields.io/badge/Status-Building%20in%20public-16A34A?style=for-the-badge" alt="Building in public" />
-</p>
+<br /><br />
 
-<p><i>I enjoy understanding how things work under the hood — from machine learning models to the software systems that make them useful.</i></p>
+<a href="https://github.com/muhammadtihame">
+  <img src="https://img.shields.io/badge/GitHub-muhammadtihame-070A12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub profile" />
+</a>&nbsp;
+<a href="https://github.com/muhammadtihame?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-15_Public-070A12?style=for-the-badge&logo=git&logoColor=3B82F6" alt="Public repositories" />
+</a>&nbsp;
+<a href="#featured-projects">
+  <img src="https://img.shields.io/badge/Portfolio-Featured_Work-070A12?style=for-the-badge&logo=vercel&logoColor=8B5CF6" alt="Featured work" />
+</a>&nbsp;
+<a href="https://github.com/muhammadtihame?tab=stars">
+  <img src="https://img.shields.io/badge/Focus-AI_&_Systems-070A12?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Focus: AI and Systems" />
+</a>
 
-</div>
+<br /><br />
 
----
-
-## About me
-
-I'm **Mohammad Tihame**, an AI engineering student interested in the intersection of **artificial intelligence, backend development, and systems engineering**.
-
-I use my GitHub to document what I'm learning, experiment with ideas, and build projects that help me understand technology beyond the surface level. My current toolkit is strongest in Python, and I'm expanding my work across lower-level and performance-oriented programming.
-
-- **Interested in:** AI engineering, machine learning, backend systems, computer vision, and efficient software.
-- **Main language:** Python.
-- **Also exploring:** Cython, C++, C, and TypeScript.
-- **Approach:** Learn by building, test ideas, read source code, and improve through iteration.
-- **Currently:** Building projects and strengthening my foundations in AI and systems engineering.
-
-> I'm especially interested in teams that value curiosity, engineering fundamentals, ownership, and thoughtful execution.
-
-## What I work with
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,typescript,git,github,linux,vscode&perline=8" alt="Technology icons" />
+<!-- Animated Domain Marquee -->
+<img src="assets/marquee.svg" width="100%" alt="Core engineering domains marquee" />
 
 </div>
 
-### Languages in my public repositories
+<br />
 
-<!-- This chart is generated from GitHub's public language data. -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadtihame&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=CBD5E1" height="165" alt="Most used languages" />
-</div>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-*Language percentages describe the code currently detected in public repositories; they are not a measure of proficiency.*
+## About Me
 
----
+I'm **Mohammad Tihame**, an AI engineer focused on building intelligent systems and reliable software—from self-supervised vision models and multimodal agents to fast backend services and low-level search engines.
 
-## Selected projects
+My work sits at the intersection of **artificial intelligence**, **backend engineering**, and **systems programming**. Python is my primary language for research and applied ML, alongside **C++**, **Cython**, **C**, and **TypeScript** when performance, native integration, or end-to-end product execution matter.
 
-A few repositories that represent the areas I'm exploring. Open each repository for the implementation, code, and current project status.
+I prefer learning by building real systems, reading source code, measuring behavior, and refining architectures through iteration.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Featured Projects
+
+Selected public repositories spanning multimodal agents, self-supervised computer vision, high-performance C++ retrieval, cognitive-aware interfaces, and applied ML.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/muhammadtihame/AI-PoweredStudentPerformancePrediction">AI-Powered Student Performance Prediction</a></h3>
-      <p>A machine-learning project focused on student data and academic performance prediction. The repository includes serialized LightGBM classification and regression models, feature metadata, a dataset, and an application entry point.</p>
-      <p><sub>Python · Machine Learning · LightGBM</sub></p>
-      <a href="https://github.com/muhammadtihame/AI-PoweredStudentPerformancePrediction">Explore repository →</a>
+      <a href="https://github.com/muhammadtihame/Vela">
+        <img src="https://raw.githubusercontent.com/muhammadtihame/Vela/main/docs/assets/hero-banner.png" width="100%" alt="Vela — Cross-Platform Multimodal AI Mobile Agent" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/Vela">Vela</a></h3>
+      <p><b>What it does:</b> A cross-platform, real-time multimodal AI mobile agent for Android and iOS supporting full-duplex interruptible voice, live screen understanding, and confirmed native actions.</p>
+      <p><b>Problem it solves:</b> Moves beyond turn-based mobile chatbots by pairing streaming voice and deduplicated screen frames with an <i>Observe → Plan → Policy Gate → Act → Verify</i> loop and explicit user approval.</p>
+      <p><sub><b>Stack:</b> Python · FastAPI · React Native · TypeScript · Kotlin · Swift · PostgreSQL · Redis · LiveKit</sub></p>
+      <a href="https://github.com/muhammadtihame/Vela"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/muhammadtihame/I-JEPA">I-JEPA</a></h3>
-      <p>An exploration associated with Image-based Joint-Embedding Predictive Architecture (I-JEPA), a self-supervised computer-vision approach that predicts representations in latent space rather than reconstructing image pixels.</p>
-      <p><sub>Python · AI Research · Computer Vision</sub></p>
-      <a href="https://github.com/muhammadtihame/I-JEPA">Explore repository →</a>
+      <a href="https://github.com/muhammadtihame/I-JEPA">
+        <img src="https://raw.githubusercontent.com/muhammadtihame/I-JEPA/main/docs/assets/architecture.png" width="100%" alt="I-JEPA (JEPA-Lite) Architecture" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/I-JEPA">I-JEPA (JEPA-Lite)</a></h3>
+      <p><b>What it does:</b> A lightweight PyTorch implementation of Image-based Joint Embedding Predictive Architecture for self-supervised representation learning without pixel reconstruction or class labels.</p>
+      <p><b>Problem it solves:</b> Explores efficient latent-space prediction via EMA target encoders, collapse-aware adaptive training, and hardware-budget planning for accessible experimentation.</p>
+      <p><sub><b>Stack:</b> Python · PyTorch · Jupyter · Safetensors · Self-Supervised Learning</sub></p>
+      <a href="https://github.com/muhammadtihame/I-JEPA"><b>View repository →</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/muhammadtihame/Vela">Vela</a></h3>
-      <p>A project in my public workbench. Visit the repository for its current scope, implementation details, and development progress.</p>
-      <p><sub>Python · Project development</sub></p>
-      <a href="https://github.com/muhammadtihame/Vela">Explore repository →</a>
+      <a href="https://github.com/muhammadtihame/SearAG">
+        <img src="assets/project-searag.svg" width="100%" alt="SearAG — C++ Hybrid Search Engine with MCP and RAG" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/SearAG">SearAG</a></h3>
+      <p><b>What it does:</b> A modern C++20/23 hybrid search engine combining Okapi BM25 lexical ranking with SIMD-accelerated vector similarity, exposed via a native MCP (JSON-RPC 2.0) server and RAG pipeline.</p>
+      <p><b>Problem it solves:</b> Delivers fast, low-dependency document retrieval and agent-ready search with memory-mapped indexes and graceful fallback when external LLM keys are absent.</p>
+      <p><sub><b>Stack:</b> C++20/23 · SIMD (AVX2/NEON) · BM25 · MCP · RAG</sub></p>
+      <a href="https://github.com/muhammadtihame/SearAG"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ <a href="https://github.com/muhammadtihame/HumIntOS">HumIntOS</a></h3>
-      <p>A project in my public workbench. The repository is the best place to see its current direction, code, and latest updates.</p>
-      <p><sub>Python · Project development</sub></p>
-      <a href="https://github.com/muhammadtihame/HumIntOS">Explore repository →</a>
+      <a href="https://github.com/muhammadtihame/HumIntOS">
+        <img src="assets/project-humintos.svg" width="100%" alt="HumIntOS — Cognitive Awareness Platform" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/HumIntOS">HumIntOS</a></h3>
+      <p><b>What it does:</b> A real-time cognitive awareness and adaptive UI platform that fuses webcam signals, behavioral telemetry, and voice/text emotion analysis to dynamically adjust interface modes over WebSockets.</p>
+      <p><b>Problem it solves:</b> Applies Cognitive Load Theory to help interfaces respond to focus, stress, and overload states with tailored layouts and context-aware assistant tone.</p>
+      <p><sub><b>Stack:</b> Python · FastAPI · OpenCV · MediaPipe · Hume AI · React · Vite · WebSockets</sub></p>
+      <a href="https://github.com/muhammadtihame/HumIntOS"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/muhammadtihame/MCP-RAG-AGENT">
+        <img src="assets/project-mcp-rag.svg" width="100%" alt="MCP RAG Agent — Fully Local Agentic RAG" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/MCP-RAG-AGENT">MCP RAG Agent</a></h3>
+      <p><b>What it does:</b> A fully local Retrieval-Augmented Generation agent combining Ollama inference, ChromaDB vector storage, LangGraph ReAct orchestration, and MCP tool integration with source citations.</p>
+      <p><b>Problem it solves:</b> Enables private local document Q&amp;A and AI-assisted system control while keeping humans in the loop with explicit approval and an instant emergency stop.</p>
+      <p><sub><b>Stack:</b> Python · Ollama · ChromaDB · LangGraph · MCP</sub></p>
+      <a href="https://github.com/muhammadtihame/MCP-RAG-AGENT"><b>View repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/muhammadtihame/AI-PoweredStudentPerformancePrediction">
+        <img src="assets/project-student-ml.svg" width="100%" alt="AI-Powered Student Performance Prediction" />
+      </a>
+      <h3><a href="https://github.com/muhammadtihame/AI-PoweredStudentPerformancePrediction">Student Performance Prediction</a></h3>
+      <p><b>What it does:</b> A full-stack ML application for managing academic records and predicting student pass/fail outcomes and final scores using LightGBM classification and regression models.</p>
+      <p><b>Problem it solves:</b> Brings tabular predictive modeling into an interactive admin/student workflow with RESTful FastAPI endpoints and serialized model inference.</p>
+      <p><sub><b>Stack:</b> Python · LightGBM · FastAPI · Pandas</sub></p>
+      <a href="https://github.com/muhammadtihame/AI-PoweredStudentPerformancePrediction"><b>View repository →</b></a>
     </td>
   </tr>
 </table>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## GitHub activity
+## GitHub Telemetry
+
+Live metrics and language distribution are generated directly from the **GitHub GraphQL API** and refreshed automatically via GitHub Actions—zero broken third-party proxies.
 
 <div align="center">
 
-<!-- Live cards update from public GitHub profile data. -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadtihame&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub profile statistics" />
-<img height="170" src="https://streak-stats.demolab.com?user=muhammadtihame&theme=transparent&hide_border=true&background=0D1117&ring=00D4FF&fire=38BDF8&currStreakLabel=00D4FF&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
+<table border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/stats-card.svg" width="100%" alt="Live GitHub profile statistics" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/languages-card.svg" width="100%" alt="Most used languages across public repositories" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadtihame&bg_color=0D1117&color=CBD5E1&line=00D4FF&point=38BDF8&area=true&hide_border=true" alt="Animated GitHub activity graph" />
+<img src="assets/activity-graph.svg" width="100%" alt="35-day animated GitHub contribution activity graph" />
+
+<br /><br />
+
+<img src="https://streak-stats.demolab.com?user=muhammadtihame&theme=transparent&hide_border=true&background=070A12&ring=00E5FF&fire=3B82F6&currStreakLabel=00E5FF&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" height="165" alt="GitHub contribution streak" />
 
 </div>
 
-### Contribution calendar
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Contribution Grid Snake
+
+Generated directly inside this repository by [`.github/workflows/snake.yml`](.github/workflows/snake.yml) on a scheduled GitHub Actions workflow.
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution grid snake" src="assets/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Tech Stack &amp; Capabilities
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,ts,react,fastapi,pytorch,postgres,redis,docker,git,github,linux,vscode&perline=7&theme=dark" alt="Technology stack icons" />
+
+<br /><br />
+
+<img src="assets/skills.svg" width="100%" alt="Engineering focus areas and capabilities matrix" />
 
 </div>
 
-> The contribution snake requires a GitHub Actions workflow in this profile repository to generate its SVG. If it does not appear, enable the workflow described in the `snk` project documentation.
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
+## Direction &amp; Philosophy
 
-## How I like to build
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Currently Building</h3>
+      <ul>
+        <li><b>JEPA-Lite (I-JEPA v0.2):</b> Verified invariants, collapse-aware adaptive training, and hardware-budget planning.</li>
+        <li><b>Vela:</b> Real-time multimodal mobile agent architecture with safe, user-confirmed actions.</li>
+        <li><b>SearAG:</b> Hybrid retrieval and MCP tooling in modern C++.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Currently Exploring</h3>
+      <ul>
+        <li>Self-supervised representation learning &amp; latent-space world models.</li>
+        <li>Low-level performance engineering with C++, Cython, and SIMD.</li>
+        <li>Reliable agent orchestration, safety gates, and local inference pipelines.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Engineering Interests</h3>
+      <ul>
+        <li>AI Engineering &amp; Applied Machine Learning</li>
+        <li>Real-Time Backend &amp; Distributed Systems</li>
+        <li>Computer Vision &amp; Multimodal Interfaces</li>
+        <li>Model Context Protocol (MCP) &amp; RAG Infrastructure</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Development Philosophy</h3>
+      <ul>
+        <li><b>Fundamentals first:</b> Understand data structures, interfaces, and trade-offs before adding complexity.</li>
+        <li><b>Build end to end:</b> Connect models, APIs, and UX into working software.</li>
+        <li><b>Measure &amp; iterate:</b> Prefer evidence, invariants, and steady refinement over hype.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-- **Understand the problem first.** Define what the software should do before choosing tools.
-- **Prefer fundamentals.** Learn the data structures, algorithms, interfaces, and trade-offs behind an implementation.
-- **Build end to end.** Connect models, APIs, data, and user-facing applications into something usable.
-- **Iterate in public.** Keep projects visible, learn from feedback, and improve the work over time.
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Let's connect
+## Let's Connect
 
-I'm open to connecting with engineers, researchers, builders, and teams working on ambitious and useful products. If something here interests you, feel free to reach out or open a discussion on GitHub.
+Always glad to connect with engineers, researchers, and builders working on ambitious AI and software systems. Feel free to explore the repositories or start a conversation on GitHub.
 
 <div align="center">
-
-<a href="https://github.com/muhammadtihame"><img src="https://img.shields.io/badge/Follow%20my%20work-GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,55:102A43,100:050816&height=110&section=footer" alt="Footer wave" />
+<a href="https://github.com/muhammadtihame">
+  <img src="https://img.shields.io/badge/Follow_@muhammadtihame-070A12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Follow on GitHub" />
+</a>
 
-<sub>Building, learning, and getting better — one commit at a time.</sub>
+<br /><br />
+
+<img src="assets/footer.svg" width="100%" alt="Mohammad Tihame footer banner" />
 
 </div>
