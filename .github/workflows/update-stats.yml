@@ -2,7 +2,7 @@ name: Update GitHub Profile Stats
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "15 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,5 +36,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: refresh live GitHub telemetry SVGs"
+            git pull --rebase origin main
             git push
           fi
