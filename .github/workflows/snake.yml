@@ -21,9 +21,9 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00E5FF&color_dots=#0D1220,#0E3A5D,#1D4ED8,#3B82F6,#00E5FF
-            assets/github-contribution-grid-snake.svg?palette=github-light&color_snake=#2563EB
-            assets/github-contribution-grid-snake.gif?palette=github-dark&color_snake=#00E5FF&color_dots=#0D1220,#0E3A5D,#1D4ED8,#3B82F6,#00E5FF
+            assets/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF9E94&color_dots=#160909,#4D1310,#8E221D,#D6372C,#FF6B5E
+            assets/github-contribution-grid-snake.svg?palette=github-light&color_snake=#DC3A2D
+            assets/github-contribution-grid-snake.gif?palette=github-dark&color_snake=#FF9E94&color_dots=#160909,#4D1310,#8E221D,#D6372C,#FF6B5E
 
       - name: Commit and push generated snake assets
         run: |
@@ -33,7 +33,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update contribution snake animation"
+            git commit -m "chore: update crimson contribution snake animation"
             git pull --rebase origin main
             git push
           fi

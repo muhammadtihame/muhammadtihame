@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate stats, languages, and activity SVGs
+      - name: Generate live crimson SVG cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
@@ -31,11 +31,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-card.svg assets/languages-card.svg assets/activity-graph.svg
+          git add assets/about-gitlog.svg assets/stats-langs.svg assets/streak-heatmap.svg
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: refresh live GitHub telemetry SVGs"
+            git commit -m "chore: refresh live crimson telemetry SVGs"
             git pull --rebase origin main
             git push
           fi

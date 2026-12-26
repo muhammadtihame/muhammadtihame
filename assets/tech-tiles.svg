@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" fill="none" role="img" aria-label="Tech stack tiles">
+  <rect x="0.75" y="0.75" width="998.5" height="258.5" rx="14" fill="#0B0404" stroke="#2D1313" stroke-width="1.2"/>
+  <rect x="28" y="18" width="11" height="11" rx="3" fill="#FF4B3E">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="48" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#F8ECEC">stack</text>
+  <text x="102" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#7D5E5E">ai · ml · dl · nlp · llms · agentic · data</text>
+  
+    <g transform="translate(28, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="0.00s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#3776AB" stroke="#FFD43B" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#FFD43B">Py</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Python</text>
+    </g>
+    <g transform="translate(148, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="0.22s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#1F0D0A" stroke="#EE4C2C" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#EE4C2C">Pt</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">PyTorch</text>
+    </g>
+    <g transform="translate(268, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="0.44s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#1F1208" stroke="#F7931E" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#F7931E">ML</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Scikit</text>
+    </g>
+    <g transform="translate(388, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="0.66s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#220B0A" stroke="#FF5A4E" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#FF5A4E">LG</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">LightGBM</text>
+    </g>
+    <g transform="translate(508, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="0.88s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#130D24" stroke="#5C3EE8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#5C3EE8">CV</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">OpenCV</text>
+    </g>
+    <g transform="translate(628, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="1.10s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#1F1908" stroke="#F5B700" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#F5B700">Cy</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Cython</text>
+    </g>
+    <g transform="translate(748, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="1.32s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#0F1A29" stroke="#659AD2" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#659AD2">C+</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">C++</text>
+    </g>
+    <g transform="translate(868, 48)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="1.54s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#151B22" stroke="#A8B9CC" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#A8B9CC">C</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">C</text>
+    </g>
+    <g transform="translate(28, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="1.76s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#0D1A2B" stroke="#3178C6" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#3178C6">TS</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">TypeScript</text>
+    </g>
+    <g transform="translate(148, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="1.98s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#211E06" stroke="#F7DF1E" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#F7DF1E">JS</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">JavaScript</text>
+    </g>
+    <g transform="translate(268, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="2.20s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#221208" stroke="#F37626" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#F37626">Jp</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Jupyter</text>
+    </g>
+    <g transform="translate(388, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="2.42s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#121E0B" stroke="#89E051" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#89E051">$_</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Shell</text>
+    </g>
+    <g transform="translate(508, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="2.64s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#0A1B29" stroke="#2496ED" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#2496ED">Dk</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Docker</text>
+    </g>
+    <g transform="translate(628, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="2.86s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#071E1C" stroke="#009688" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#009688">FA</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">FastAPI</text>
+    </g>
+    <g transform="translate(748, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="3.08s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#220E09" stroke="#F05032" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#F05032">Gt</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Git</text>
+    </g>
+    <g transform="translate(868, 152)">
+      <rect width="104" height="88" rx="12" fill="#130808" stroke="#2D1313" stroke-width="1">
+        <animate attributeName="stroke" values="#2D1313;#7A231E;#2D1313" dur="4.8s" begin="3.30s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="30" y="14" width="44" height="40" rx="9" fill="#211A06" stroke="#FCC624" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="52" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800" fill="#FCC624">Lx</text>
+      <text x="52" y="73" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#C9B3B3">Linux</text>
+    </g>
+</svg>
