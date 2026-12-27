@@ -35,7 +35,7 @@
     </g>
     <g>
       <rect x="28" y="181" width="10" height="10" rx="2.5" fill="#FF4B3E" opacity="0.92"/>
-      <text x="58" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8E7272">f50118b</text><text x="128" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#F0E2E2">made 65 contributions in the last year</text>
+      <text x="58" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8E7272">f50118b</text><text x="128" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#F0E2E2">made 66 contributions in the last year</text>
       <text x="970" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7E6161">2026</text>
       <animate attributeName="opacity" from="0.3" to="1" dur="0.7s" begin="0.42s" fill="freeze"/>
     </g>
