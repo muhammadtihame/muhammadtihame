@@ -18,7 +18,7 @@
     <g>
       <rect x="27" y="66" width="12" height="12" rx="3.2" fill="#0B0404" stroke="#FF5A4E" stroke-width="2"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/></rect>
       <text x="58" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#B59898">10ec287</text><text x="128" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#FF6958">(HEAD -&gt; main)</text><text x="252" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#F8ECEC">working on I-JEPA</text>
-      <text x="970" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7E6161">yesterday</text>
+      <text x="970" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7E6161">this week</text>
       <animate attributeName="opacity" from="0.3" to="1" dur="0.7s" begin="0.00s" fill="freeze"/>
     </g>
     <g>
